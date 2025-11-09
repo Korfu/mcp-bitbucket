@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that integrates Cursor IDE with Bitbucket Cloud, allowing you to fetch repository information and commit data directly from your Bitbucket workspace.
 
+<a href="https://glama.ai/mcp/servers/@Korfu/mcp-bitbucket">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Korfu/mcp-bitbucket/badge" alt="Bitbucket Server MCP server" />
+</a>
+
 ## Features
 
 - **List Repositories**: Fetch all repositories from your Bitbucket workspace
@@ -206,4 +210,4 @@ BitbucketMCP/
 
 ## License
 
-MIT License - see LICENSE file for details 
+MIT License - see LICENSE file for details
