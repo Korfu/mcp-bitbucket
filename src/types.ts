@@ -146,6 +146,36 @@ export interface PullRequest {
   };
 }
 
+export interface PullRequestComment {
+  id: number;
+  content: {
+    raw: string;
+    markup: string;
+    html: string;
+  };
+  user: BitbucketUser;
+  created_on: string;
+  updated_on: string;
+  deleted: boolean;
+  inline?: {
+    from?: number | null;
+    to?: number | null;
+    path: string;
+    outdated?: boolean;
+  };
+  parent?: {
+    id: number;
+  };
+  links: {
+    self: {
+      href: string;
+    };
+    html: {
+      href: string;
+    };
+  };
+}
+
 export interface BitbucketWorkspace {
   uuid: string;
   name: string;
