@@ -74,6 +74,10 @@ import {
   getPullRequestComment,
   getPullRequestCommentTool,
 } from './tools/pull-requests/getPullRequestComment.js';
+import {
+  addPullRequestComment,
+  addPullRequestCommentTool,
+} from './tools/pull-requests/addPullRequestComment.js';
 
 // Workspaces
 import {
@@ -139,6 +143,7 @@ class BitbucketMCPServer {
         updatePullRequestTool,
         listPullRequestCommentsTool,
         getPullRequestCommentTool,
+        addPullRequestCommentTool,
         // Workspaces
         listWorkspacesTool,
       ],
@@ -180,6 +185,7 @@ class BitbucketMCPServer {
           update_pull_request: updatePullRequest,
           list_pull_request_comments: listPullRequestComments,
           get_pull_request_comment: getPullRequestComment,
+          add_pull_request_comment: addPullRequestComment,
           // Workspaces
           list_workspaces: listWorkspaces,
         };
