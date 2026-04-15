@@ -10,7 +10,7 @@ A Model Context Protocol (MCP) server that integrates Cursor IDE with Bitbucket 
 - **Commit Counts**: Get total commit counts per repository
 - **Latest Commit Data**: Fetch the most recent commit date, author, and message for each repository
 - **Workspaces**: List all available workspaces.
-- **Pull Requests**: Create, view, list, and update pull requests, including reading PR comments.
+- **Pull Requests**: Create, view, list, and update pull requests, including reading and adding PR comments.
 - **Projects**: View project details and list default reviewers.
 - **Branch Restrictions**: Manage branch restrictions for projects and repositories.
 - **Commits**: Retrieve individual commits and lists of commits.
@@ -105,6 +105,7 @@ Once configured, you can use the following tools in Cursor:
 - `bitbucket_update_pull_request`
 - `bitbucket_list_pull_request_comments`
 - `bitbucket_get_pull_request_comment`
+- `bitbucket_add_pull_request_comment`
 
 ### Projects
 - `bitbucket_get_project`
@@ -136,6 +137,7 @@ Once configured, you can use the following tools in Cursor:
 - **update_pull_request**: Update an existing pull request.      //Beta version - untested
 - **list_pull_request_comments**: List all comments on a pull request (global, inline, and replies) with pagination support.
 - **get_pull_request_comment**: Get a single comment on a pull request by its ID, including inline file/line context.
+- **add_pull_request_comment**: Add a comment to a pull request. Supports general comments, inline comments on specific files/lines, and threaded replies.
 
 ### Projects
 - **get_project**: Get a single project by its key.
