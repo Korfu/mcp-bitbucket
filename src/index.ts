@@ -91,13 +91,10 @@ class BitbucketMCPServer {
   private axiosInstance: AxiosInstance;
 
   constructor() {
-    this.server = new Server({
-      name: 'bitbucket-mcp',
-      version: '1.0.0',
-      capabilities: {
-        tools: {},
-      },
-    });
+    this.server = new Server(
+      { name: 'bitbucket-mcp', version: '1.2.1' },
+      { capabilities: { tools: {} } }
+    );
 
     // Validate environment variables
     this.config = ConfigSchema.parse({

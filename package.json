@@ -1,6 +1,6 @@
 {
   "name": "@korfu/bitbucket-mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "MCP server for Bitbucket Cloud integration",
   "main": "dist/index.js",
   "bin": "dist/index.js",
@@ -17,18 +17,18 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^0.4.0",
-    "axios": "^1.6.0",
-    "zod": "^3.22.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
     "@types/node": "^20.12.7",
+    "axios": "^1.6.0",
     "commander": "^12.0.0",
-    "node-fetch": "^3.3.2"
+    "node-fetch": "^3.3.2",
+    "zod": "^3.22.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
-    "typescript": "^5.4.5",
+    "@types/node-fetch": "^2.6.11",
     "tsx": "^4.0.0",
-    "@types/node-fetch": "^2.6.11"
+    "typescript": "^5.4.5"
   },
   "repository": {
     "type": "git",
